@@ -1,0 +1,355 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: white;
+}
+
+nav a{
+    color: rgb(209, 103, 255);
+    text-decoration: none;
+    font-size: 20px;
+    padding-left: 30px;  
+    font-weight: bold;
+}
+
+nav ul{
+    margin-left: 55%;
+    margin-top: -33px;
+}
+
+nav h1{
+    color: white;
+    font-size: 46px;
+    padding-top: 12px;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+
+nav{
+    background-color: black;
+    margin-top: -10px;
+    height: 80px;
+}
+
+.nav a:hover{
+    color: white;
+}
+
+nav .active{
+    color: white;
+}
+
+.hd{
+    margin-left: 30px;
+    margin-top: 10px;
+    color:  rgb(116, 1, 165);
+    font-size: 37px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+p{
+    font-size: 21px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 40px;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+h2{
+    margin-top: 20px;
+    color: rgb(94, 2, 134);
+    text-align: center;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.gr{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    list-style-type: SQUARE;
+    font-size: 20px;
+    margin-left: 220px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.skl{
+    font-size: 20px;
+    margin-left: 220px;
+    margin-top: 10px;
+    padding: 10PX;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.skl li{
+  list-style-type: square;
+}
+
+.skl span{
+    font-weight: 750;
+    font-size: 25px;
+}
+
+.ca{
+    font-size: 20px;
+    margin-left: 400px;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ca ul li{
+    padding-bottom: 10px;
+    list-style-type: square;
+}
+
+.ca span{
+    font-weight: 750;
+    font-size: 25px;
+}
+
+/* phone */
+
+@media (min-width: 310px) and (max-width: 480px){
+
+    nav a{
+        color: rgb(209, 103, 255);
+        text-decoration: none;
+        font-size: 13px;
+        padding-left: 14px;  
+        font-weight: bold;
+    }
+    
+    nav ul{
+        margin-left: 12%;
+        margin-top: -45px;
+        padding: 10px;
+    }
+
+    nav h1{
+        color: white;
+        font-size: 30px;
+        margin-left: 1px;
+        margin-top: 13px;
+        padding: 7px;
+    }
+
+    nav{
+        background-color: black;
+        height: 45px;
+        margin-top: -13px;
+    }
+
+    .nav a:hover{
+        color: white;
+    }
+
+    nav .active{
+        color: white;
+    }
+
+    .hd{
+        margin-right: 30px;
+        margin-top: 10px;
+        color:  rgb(116, 1, 165);
+        font-size: 22px;
+        font-weight: bold;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    p{
+        font-size: 12px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        margin-left: 20px;
+        margin-top: 5px;
+    }
+
+    h2{
+        margin-top: 10px;
+        color: rgb(94, 2, 134);
+        text-align: center;
+        font-weight: bold;
+        font-family: monospace;
+        font-size: 18px;
+    }
+
+    .gr{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        list-style-type: SQUARE;
+        font-size: 13px;
+        margin-left: 60px;
+        margin-top: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .skl{
+        font-size: 13px;
+        margin-left: 30px;
+        margin-top: 5px;
+        padding: 0.1px;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        row-gap: 6px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .skl li{
+        list-style-type: square;
+    }
+
+    .skl span{
+        font-weight: 750;
+        font-size: 15px;
+    }
+    
+    .ca{
+        font-size: 12px;
+        margin-left: 30px;
+        margin-top: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .ca ul li{
+        padding-bottom: 10px;
+        list-style-type: square;
+    }
+
+    .ca span{
+        font-weight: 750;
+        font-size: 14.5px;
+    }
+
+}
+
+/* tab */
+
+@media (min-width: 481px) and (max-width: 900px) {
+    
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    body{
+        background-color: white;
+    }
+
+    nav a{
+        color: rgb(209, 103, 255);
+        text-decoration: none;
+        font-size: 18px;
+        padding-left: 30px;  
+        font-weight: bold;
+    }
+
+    nav ul{
+        margin-left: 39%;
+        margin-top: -46px;
+        padding: 10px;
+    }
+
+    nav h1{
+        color: white;
+        font-size: 45px;
+        margin-left: 30px;
+        margin-top: 10px;
+    }
+
+    nav{
+        background-color: black;
+        height: 70px;
+        width: 100%;
+        margin-top: -13px;
+    }
+
+    .nav a:hover{
+        color: white;
+    }
+
+    nav .active{
+        color: white;
+    }
+
+    .hd{
+        margin-left: 30px;
+        margin-top: 10px;
+        color:  rgb(116, 1, 165);
+        font-size: 29px;
+        font-weight: bold;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+        
+    p{
+        font-size: 20px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        margin-left: 45px;
+        margin-top: 10px;
+    }
+
+    h2{
+        margin-top: 10px;
+        color: rgb(94, 2, 134);
+        text-align: center;
+        font-weight: bold;
+        font-family: monospace;
+        font-size: 27px;
+    }
+    
+    .gr{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        list-style-type: SQUARE;
+        font-size: 17.5px;
+        margin-left: 180px;
+        margin-top: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .skl{
+        font-size: 17.5px;
+        margin-left: 100px;
+        margin-top: 5px;
+        padding: 10PX;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        row-gap: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .skl li{
+        list-style-type: square;
+    }
+
+    .skl span{
+        font-weight: 750;
+        font-size: 22px;
+    }
+
+    .ca{
+        font-size: 23px;
+        margin-left: 120px;
+        margin-top: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .ca ul li{
+        padding-bottom: 10px;
+        list-style-type: square;
+    }
+
+    .ca span{
+        font-weight: 750;
+        font-size: 22px;
+    }
+
+}
